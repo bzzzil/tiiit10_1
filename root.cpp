@@ -8,13 +8,18 @@ int main() {
     double a, b, c;
     double discriminant;
     double root1, root2;
-    
+
     cout << "Enter coefficients a, b and c: ";
-    cin >> a >> b >> c
-    
+    cin >> a >> b >> c;
+
+    if (a == 0) {
+        cout << "Coefficient 'a' cannot be zero for a quadratic equation." << endl;
+        return 1;
+    }
+
     discriminant = b*b - 4*a*c;
-    
-    if (dscriminant > 0) {
+
+    if (discriminant > 0) {
         root1 = (-b + sqrt(discriminant)) / (2*a);
         root2 = (-b - sqrt(discriminant)) / (2*a);
         cout << fixed << setprecision(4);
@@ -22,11 +27,13 @@ int main() {
         cout << "Root 2 = " << root2 << endl;
     }
     else if (discriminant == 0) {
-        root1 = -b/(2*a);
+        root1 = -b / (2*a);
         cout << fixed << setprecision(4);
         cout << "Root = " << root1 << endl;
     }
     else {
         cout << "No real roots." << endl;
     }
+
+    return 0;
 }
