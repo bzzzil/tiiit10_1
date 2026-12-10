@@ -1,6 +1,6 @@
 #include <iostream>
-#include <cmath>    // For sqrt() and pow() functions
-#include <iomanip>  // For setprecision()
+#include <cmath>    
+#include <iomanip>  
 
 using namespace std;
 
@@ -11,8 +11,7 @@ int main() {
 
     cout << "Enter coefficients a, b and c: ";
     cin >> a >> b >> c;
-
-    // Добавлена проверка, чтобы избежать деления на ноль
+    
     if (a == 0) {
         cout << "Coefficient 'a' cannot be zero (not a quadratic equation)." << endl;
         return 1;
@@ -20,7 +19,6 @@ int main() {
 
     discriminant = b*b - 4*a*c;
 
-    // Исправлена опечатка в названии переменной (было dscriminant)
     if (discriminant > 0) {
         root1 = (-b + sqrt(discriminant)) / (2*a);
         root2 = (-b - sqrt(discriminant)) / (2*a);
@@ -37,5 +35,5 @@ int main() {
         cout << "No real roots." << endl;
     }
 
-    return 0; // Добавлен явный возврат кода завершения программы
+    return 0; 
 }
