@@ -10,11 +10,11 @@ int main() {
     double root1, root2;
     
     cout << "Enter coefficients a, b and c: ";
-    cin >> a >> b >> c
+    cin >> a >> b >> c; // <-- ИСПРАВЛЕНО: добавлена точка с запятой
     
     discriminant = b*b - 4*a*c;
     
-    if (dscriminant > 0) {
+    if (discriminant > 0) { // <-- ИСПРАВЛЕНО: исправлена опечатка dscriminant
         root1 = (-b + sqrt(discriminant)) / (2*a);
         root2 = (-b - sqrt(discriminant)) / (2*a);
         cout << fixed << setprecision(4);
