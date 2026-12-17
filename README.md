@@ -26,7 +26,7 @@
 
 С помощью формулы дискриминанта:
 
-![Формула дискриминанта](https://wikimedia.org/api/rest_v1/media/math/render/svg/2b4c0d4b1f5b4c9c1e0c1b2b0e1d2c3d4e5f6a7b)
+![Формула дискриминанта](https://latex.codecogs.com/png.latex?\frac{-b\pm\sqrt{b^2-4ac}}{2a})
 
 и корней:
 
